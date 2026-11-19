@@ -17,6 +17,7 @@ First-person texts by BYD employees ("Ziwen"), published without rewriting or co
 | # | Piece | Format | Collected |
 |---|---|---|---|
 | 001 | [A Letter to BYD's Supervisors and Managers](<articles/ziwen-voices/001-a-letter-to-byd-supervisors-and-managers.md>) | A Letter from Ziwen | 2026-10-22 |
+| 002 | [Designing Interiors at BYD's Yangwang, and Losing Nearly RMB 3,000 in Performance Pay Because of One Injured Commute](<articles/ziwen-voices/002-designing-interiors-at-byd-yangwang.md>) | A First-Person Account | 2026-11-19 |
 
 About the series: [Ziwen Voices](<articles/ziwen-voices/index.md>) · [中文：子文心声](<articles/子文心声/index.md>)
 
